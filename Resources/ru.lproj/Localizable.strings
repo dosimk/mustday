@@ -1,0 +1,140 @@
+/* Panels */
+"No blocks today" = "Сегодня блоков нет";
+"Break" = "Перерыв";
+"Day is over" = "День закончен";
+"Next: %@" = "Дальше: %@";
+"%lld min" = "%lld мин";
+"Time to start" = "Пора начать";
+"Back in %lld min" = "Вернуться через %lld мин";
+"%lld of %lld" = "%lld из %lld";
+"Day %lld of %lld" = "День %lld из %lld";
+"Must-do blocks: %@" = "Важные блоки: %@";
+"Must-do blocks done today" = "Сделано важных блоков";
+"Days in a row with all must-do blocks" = "Дней подряд сделано всё важное";
+"Make it small" = "Свернуть";
+"Keep it open" = "Не сворачивать";
+"Unpin" = "Открепить";
+"Error in schedule.json: %@" = "Ошибка в schedule.json: %@";
+"Show the day" = "Показать день";
+"Set up the schedule" = "Настроить расписание";
+"Not done yet" = "Ещё не сделано";
+"Go to this block" = "Перейти к блоку";
+"Mark as done" = "Отметить сделанным";
+
+/* Buttons */
+"Start" = "Начать";
+"Pause" = "Пауза";
+"Done" = "Готово";
+"End the break" = "Закончить перерыв";
+"10 more minutes" = "Ещё 10 минут";
+"Step away for %lld min" = "Отойти на %lld мин";
+"Postpone to the end of the day" = "Отложить на конец дня";
+"Skip" = "Пропустить";
+
+/* Notifications */
+"Time for a break" = "Пора отдохнуть";
+"Time to start: %@" = "Пора начать: %@";
+"Must-do blocks: %lld of %lld" = "Важные блоки: %lld из %lld";
+"Do not feel like it? Start with 5 minutes" = "Не хочется? Начни на 5 минут";
+"Time to sleep" = "Пора спать";
+
+/* Menu bar */
+"Set up the schedule…" = "Настроить расписание…";
+"Quit MustDay" = "Выйти из MustDay";
+
+/* Damaged file */
+"The schedule file cannot be read" = "Не получилось прочитать файл расписания";
+"Show the file and quit" = "Показать файл и выйти";
+"Keep a copy and start again" = "Сохранить копию и начать заново";
+
+/* Editor */
+"Schedule" = "Расписание";
+"My day" = "Мой день";
+"Plan" = "План";
+"Settings" = "Настройки";
+"Cancel" = "Отмена";
+"Delete" = "Удалить";
+"Delete…" = "Удалить…";
+"Rename" = "Переименовать";
+"Rename…" = "Переименовать…";
+"Name" = "Название";
+"Note" = "Заметка";
+
+/* Editor: day */
+"Add a day type" = "Добавить вид дня";
+"New day type" = "Новый вид дня";
+"Rename the day type" = "Название вида дня";
+"Delete “%@”?" = "Удалить «%@»?";
+"Wake up" = "Подъём";
+"Add a block" = "Добавить блок";
+"New block" = "Новый блок";
+"Click a block to change it, drag it to move." = "Нажми на блок, чтобы изменить его. Перетащи, чтобы поменять порядок.";
+"Until %@ · work %@" = "До %@ · работа %@";
+"Work" = "Работа";
+"How long" = "Сколько длится";
+"min" = "мин";
+"Break after it" = "Перерыв после";
+"Kind" = "Вид";
+"Home and sport" = "Дом и спорт";
+"Rest" = "Отдых";
+"Must be done" = "Обязательно сделать";
+"Reminds you until you start" = "Будет напоминать, пока не начнёшь";
+"New topic every day" = "Каждый день новая тема";
+"Topics are set on the “Plan” tab" = "Темы задаются на вкладке «План»";
+"Delete the block" = "Удалить блок";
+
+/* Editor: plan */
+"No plan" = "Плана нет";
+"A plan gives every day its own topics, for example three weeks before an exam. Without it every day is the same." = "План даёт каждому дню свои темы, например на три недели перед экзаменом. Без плана все дни одинаковые.";
+"Make a plan" = "Создать план";
+"Delete the plan…" = "Удалить план…";
+"Turn on “New topic every day” for a block on the “My day” tab, and it appears here." = "Включи у блока «Каждый день новая тема» на вкладке «Мой день», и он появится здесь.";
+"Paste topics from a copied table" = "Вставить темы из скопированной таблицы";
+"Delete the plan with its topics?" = "Удалить план вместе с темами?";
+"From" = "С";
+"to" = "по";
+"Days: %lld" = "Дней: %lld";
+"Day type" = "Вид дня";
+"No table found. Its first row needs block names: %@" = "Таблица не найдена. В первой строке нужны названия блоков: %@";
+
+/* Editor: settings */
+"Window on top of other apps" = "Окно поверх программ";
+"Transparency" = "Прозрачность";
+"Height of the big window" = "Высота большого окна";
+"%lld blocks" = "Блоков: %lld";
+"Remind from" = "Напоминать с";
+"Remind until" = "Напоминать до";
+"Must-do blocks" = "Важные блоки";
+"A block with a star that is not started is repeated every 5 minutes in these hours." = "Если блок со звездой не начат, напоминание приходит каждые 5 минут в эти часы.";
+"Sleep" = "Сон";
+"Remind me to go to bed" = "Напоминать ложиться спать";
+"Time" = "Время";
+"The cup button" = "Кнопка с чашкой";
+"Step away for" = "Отойти на";
+"Pauses the block and calls you back when this time is over." = "Ставит блок на паузу и зовёт обратно, когда время выйдет.";
+
+/* Sample schedule */
+"Usual day" = "Обычный день";
+"Walk" = "Прогулка";
+"Back home? Press “Done”" = "Вернулся - нажми «Готово»";
+"Exercise" = "Зарядка";
+"Main task" = "Главная задача";
+"One task, no mail and no chats" = "Одна задача, без почты и чатов";
+"Mail and calls" = "Почта и звонки";
+"Lunch" = "Обед";
+"Second task" = "Вторая задача";
+"Reading" = "Чтение";
+"Plan for tomorrow" = "План на завтра";
+
+/* Sample plan for the README pictures */
+"Short day" = "Короткий день";
+"Outline" = "Структура";
+"First draft" = "Первый черновик";
+"Examples" = "Примеры";
+"Pictures" = "Картинки";
+"Review" = "Вычитка";
+"Chapter 1" = "Глава 1";
+"Chapter 2" = "Глава 2";
+"Chapter 3" = "Глава 3";
+"Chapter 4" = "Глава 4";
+"Repeat the hard parts" = "Повторить сложное";
