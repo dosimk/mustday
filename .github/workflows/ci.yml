@@ -1,0 +1,20 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: macos-26
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - run: ./check.sh
+      - run: ./build.sh
+      - name: Draw the README pictures
+        run: .build/MustDay.app/Contents/MacOS/MustDay --snapshot .build/snapshot
