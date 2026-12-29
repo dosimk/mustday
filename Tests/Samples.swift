@@ -17,3 +17,11 @@ let reading = Block(id: "reading", title: "Reading", minutes: 30, hasTopic: true
 
 let usual = DayType(id: "usual", name: "Usual", blocks: [walk, project, mail, lunch, reading])
 let short = DayType(id: "short", name: "Short", blocks: [walk, project])
+
+func timer(_ blocks: [Block]) -> DayTimer {
+    DayTimer(DayPlan(day: monday, blocks: blocks))
+}
+
+func minutesLeft(_ day: DayTimer, at now: Date) -> Double? {
+    day.time.map { $0.left(at: now) / 60 }
+}
