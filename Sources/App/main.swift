@@ -3,6 +3,12 @@ import AppKit
 let arguments = CommandLine.arguments
 let app = NSApplication.shared
 
+// MustDay --snapshot <folder>
+if arguments.count >= 3, arguments[1] == "--snapshot" {
+    try Snapshot.write(to: URL(filePath: arguments[2]))
+    exit(0)
+}
+
 // MustDay --data <folder>: try the app without touching the real schedule.
 let isTrial = arguments.count >= 3 && arguments[1] == "--data"
 let storage = isTrial ? Storage(folder: URL(filePath: arguments[2])) : .standard
